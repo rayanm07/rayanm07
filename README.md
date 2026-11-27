@@ -99,7 +99,7 @@ Exploring autonomous racing systems through ROS2.
 
 [![GitHub](https://img.shields.io/badge/GitHub-rayanm07-181717?style=for-the-badge&logo=github)](https://github.com/rayanm07)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-rayan-mudassir-b79528398/)
 
 <br/>
 
